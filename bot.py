@@ -5,7 +5,8 @@ import datetime
 import re
 
 # ================= НАСТРОЙКИ =================
-TOKEN = "MTU4NjUxODY5ODc2MjY5ODgxNQ.GYFwQ8.P3IvbB267SNUuki_pum1Kotm_SYYOCtTC9CSro"
+import os
+TOKEN = os.getenv("TOKEN")
 LOG_CHANNEL_ID = 1586520528506851328  # ID канала для логов
 
 # Белый список ID (Владелец, тех. админы, которым разрешено всё)
